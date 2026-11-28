@@ -49,7 +49,7 @@ those still require separate live checks before a real session.
 
 ## Experimental build (FEAT-RT-901)
 
-This branch pins gperea602/shadGT at bbd838b3cdfe215184495fd9b5cf6967a4ecd1de. The branch-local
+FEAT-RT-914 pins the tested renderer with FIX-SGT-119 at eb0dc59ab490682e23ebd8a6a8f8c93eebd6e9ad in gperea602/shadGT. The branch-local
 Diagnostics workflow builds both personal forks, tests Python controls, and
 uploads checked ZIPs plus discovery scripts as Actions artifacts. It never
 calls the upstream package workflow or registry. The workflow is restricted to
