@@ -32,7 +32,10 @@ class GitHubSourceTests(unittest.TestCase):
                     self.assertNotIn('RyGT-Team/shadGT', workflow)
                     self.assertNotIn('registry_ci.py', workflow)
                     self.assertIn("github.repository == 'gperea602/RyGT'", workflow)
-                    self.assertIn("github.ref == 'refs/heads/feat/shader-preparation-nvidia-4070'", workflow)
+                    # FIX-RT-916: graphics CI must stay isolated from shader and AI branches.
+                    self.assertIn("github.ref == 'refs/heads/feat/giulio-graphics-enhanced'", workflow)
+                    self.assertIn("branches: [feat/giulio-graphics-enhanced]", workflow)
+                    self.assertIn('pin["branch"] == "feat/giulio-graphics-enhanced"', workflow)
                     self.assertIn("https://github.com/gperea602/shadGT.git", workflow)
                     self.assertIn("git rev-parse HEAD", workflow)
                 else:
